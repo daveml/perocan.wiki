@@ -3,7 +3,7 @@
 Host = Hardware device containing input/output peripherals (i.e Teensy)
 Client = Device consuming data from input peripherals or sending data to output peripherals
 
-- Device Compatibility
+- Device Compatibility`BR`
 Arduino
 RoboRIO
 

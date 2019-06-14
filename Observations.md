@@ -20,8 +20,12 @@ m=Device Manufacturer
 a=ApiID
 i=Device ID
 
-Globals in WPILIB CAN Driver## 
+## Globals in WPILIB CAN Driver
 wpilibj/src/main/java/edu/wpi/first/wpilibj/CAN.java:  public static final int kTeamManufacturer = 8;  
 wpilibj/src/main/java/edu/wpi/first/wpilibj/CAN.java:  public static final int kTeamDeviceType = 10;
 
-
+## Priorities
+Lowest number has highest priority
+**Device Types**
+RoboRIO = 0x0A
+PDP = 0x08

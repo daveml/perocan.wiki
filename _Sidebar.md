@@ -1,1 +1,1 @@
-Documentation
+[Documentation](https://github.com/daveml/perocan/wiki/Documentation)

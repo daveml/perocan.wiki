@@ -27,4 +27,5 @@ Example structure
 Teensy Pin Assignments  
 | Pin # | Fcn #1 | Fcn #2 | Fcn #3 | Fcn #4|
 | --- | --- | --- | --- | --- |
-| | | | | |
+| 0 | DIO | UART Rx | Touch | |
+| 1 | DIO | UART Tx | Touch | |

@@ -19,8 +19,8 @@ Digital Output
 I2C
 
 - Data Transported  
-IN - 8-bit ADC  
-IN/OUT - Digital IO  
-I2C - ReadOnly Metadata  
+Analog IN - 8-bit ADC (down converted from 10-bit)
+Digital IN/OUT - Digital IO  
+I2C - Read Only Metadata  
 Status - Inline and global
 

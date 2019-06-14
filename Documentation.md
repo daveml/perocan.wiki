@@ -16,11 +16,30 @@ PWM
 Analog Input  
 Digital Input  
 Digital Output  
-I2C
-
+I2C  
+ 
 - Data Transported  
-Analog IN - 8-bit ADC (down converted from 10-bit)
-Digital IN/OUT - Digital IO  
+Analog IN - 8-bit ADC (down converted from 10-bit)  
+Digital IN/OUT - Digital IO   
 I2C - Read Only Metadata  
-Status - Inline and global
+Status - Inline and global  
+PWM OUT - 8-bit ???  
+
+# Messaging  
+C2H_Status_REQ  
+H2C_Status_RSP  
+
+C2H_Analog_Config_REQ  
+H2C_Analog_Config_RSP  
+
+H2C_Analog_REQ  
+H2C_Analog_RSP  
+H2C_Analog_IND  
+
+C2H_Digital_Config_REQ  
+H2C_Digital_Config_RSP  
+
+C2H_Digital_REQ  
+C2H_Digital_RSP  
+C2H_Digital_IND  
 

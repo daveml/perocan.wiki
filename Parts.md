@@ -6,3 +6,5 @@
  *  (1) 2p 
 
 [Sparkfun Level Shifter](https://www.digikey.com/product-detail/en/sparkfun-electronics/PRT-00449/1568-1283-ND/5762433&?gclid=Cj0KCQjwi43oBRDBARIsAExSRQE73h1JLufEAdih4RTsf9walOfjef718fkHN5pmRk8dxEWFmo1ksuMaAsE2EALw_wcB)
+
+[SN65HVD230QDG4Q1 CAN Transciever](https://www.digikey.com/product-detail/en/texas-instruments/SN65HVD230QDG4Q1/296-23353-5-ND/1835639?WT.srch=1&gclid=Cj0KCQjwi43oBRDBARIsAExSRQGIqc8igf8L0aB50hkUsBq30X9OKYAcsOUN-mdaouBn4oXc5DmuR9UaAnrMEALw_wcB)

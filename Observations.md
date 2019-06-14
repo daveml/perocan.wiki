@@ -2,12 +2,12 @@
 
 From CANAPI.cpp  
 _static int32_t CreateCANId(CANStorage* storage, int32_t apiId) {  
-  _int32_t createdId = 0;  
-  _createdId |= (static_cast<int32_t>(storage->deviceType) & 0x1F) << 24;  
-  _createdId |= (static_cast<int32_t>(storage->manufacturer) & 0xFF) << 16;  
-  _createdId |= (apiId & 0x3FF) << 6;  
-  _createdId |= (storage->deviceId & 0x3F);  
-  _return createdId;
+  int32_t createdId = 0;  
+  createdId |= (static_cast<int32_t>(storage->deviceType) & 0x1F) << 24;  
+  createdId |= (static_cast<int32_t>(storage->manufacturer) & 0xFF) << 16;  
+  createdId |= (apiId & 0x3FF) << 6;  
+  createdId |= (storage->deviceId & 0x3F);  
+  return createdId;
 }_
 
 |3222 2222|2222 1111|1111 1000|0000 0000|  

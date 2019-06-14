@@ -1,14 +1,14 @@
 # CAN Identifier decode  
 
 From CANAPI.cpp  
-static int32_t CreateCANId(CANStorage* storage, int32_t apiId) {  
-  int32_t createdId = 0;  
-  createdId |= (static_cast<int32_t>(storage->deviceType) & 0x1F) << 24;  
-  createdId |= (static_cast<int32_t>(storage->manufacturer) & 0xFF) << 16;  
-  createdId |= (apiId & 0x3FF) << 6;  
-  createdId |= (storage->deviceId & 0x3F);  
-  return createdId;
-}
+_static int32_t CreateCANId(CANStorage* storage, int32_t apiId) {  _
+  _int32_t createdId = 0;  _
+  _createdId |= (static_cast<int32_t>(storage->deviceType) & 0x1F) << 24;  _
+  _createdId |= (static_cast<int32_t>(storage->manufacturer) & 0xFF) << 16;  _
+  _createdId |= (apiId & 0x3FF) << 6;  _
+  _createdId |= (storage->deviceId & 0x3F);  _
+  _return createdId;_
+_}_
 
 |3222 2222|2222 1111|1111 1000|0000 0000|  
 |1098 7654|3210 9876|5432 1098|7654 3210|  

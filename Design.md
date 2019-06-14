@@ -29,3 +29,9 @@ Teensy Pin Assignments
 | --- | --- | --- | --- | --- |
 | 0 | DIO | UART Rx | Touch | |
 | 1 | DIO | UART Tx | Touch | |
+
+
+| Syntax      | Description |
+| ----------- | ----------- |
+| Header      | Title       |
+| Paragraph   | Text        |

@@ -30,7 +30,7 @@ Teensy Pin Assignments
 | --- | --- | --- | --- | --- |
 | 0 | DIO | UART Rx | Touch | |
 | 1 | DIO | UART Tx | Touch | |
-| 3 | CAN Tx | | | |
+| 3 | CAN Tx | 
 | 4 | CAN Rx | | | |
 | 1 | DIO | UART Tx | Touch | |
 | 1 | DIO | UART Tx | Touch | |

@@ -25,3 +25,6 @@ Digital IN/OUT - Digital IO
 I2C - Read Only Metadata  
 Status - Inline and global  
 PWM OUT - 8-bit ???  
+
+- Accept external 12vDC and 5vDC power
+(Teensy natively can accept 3.6-6.0vDC)

@@ -10,12 +10,12 @@ _static int32_t CreateCANId(CANStorage* storage, int32_t apiId) {
   return createdId;
 }_  
 
-'''  
+```
 |3222 2222|2222 1111|1111 1000|0000 0000|  
 |1098 7654|3210 9876|5432 1098|7654 3210|  
 |---- ----|---- ----|---- ----|---- ----|  
 |   t tttt mmmm mmmm aaaa aaaa aaii iiii|   
-'''  
+```
 
 t=Device Type
 m=Device Manufacturer

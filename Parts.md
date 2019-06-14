@@ -14,3 +14,8 @@
 | fine pitch shunt | [1.27mm shunt 1x2 ](https://www.digikey.com/product-detail/en/adam-tech/HMSC-G/2057-HMSC-G-ND/9830451)
 
 
+
+
+
+
+[Resistor Packages](https://www.electronics-notes.com/articles/electronic_components/resistors/surface-mount-smt-smd-resistor.php)

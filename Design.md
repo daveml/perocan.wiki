@@ -23,3 +23,8 @@ Example structure
                      < Analog 3 >< Analog 2 > < Analog 1 >< Analog 0 > <Dig I/O> 
 ```
 
+
+Teensy Pin Assignments
+|Pin # | Fcn #1 | Fcn #2 | Fcn #3 | Fcn #4|
+|------|-------|-------|-------|-------|
+| | | | | |

@@ -36,8 +36,9 @@ Teensy Pin Assignments
 | 6  | DIO | PWM | 
 | 9  | DIO | PWM |
 | 10 | DIO | PWM | SPI CS |
-| 11 | DIO | PWM | SPI DO |
-| 12 | DIO | PWM | SPI DI |
+| 11 | DIO | SPI DO |
+| 12 | DIO | SPI DI |
+
 
 
 | Syntax      | Description |

@@ -28,15 +28,16 @@ Teensy Pin Assignments
 
 | Pin # | Fcn #1 | Fcn #2 | Fcn #3 | Fcn #4|
 | --- | --- | --- | --- | --- |
-| 0 | DIO | UART Rx | Touch | |
-| 1 | DIO | UART Tx | Touch | |
-| 3 | CAN Tx | 
-| 4 | CAN Rx | | | |
-| 1 | DIO | UART Tx | Touch | |
-| 1 | DIO | UART Tx | Touch | |
-| 1 | DIO | UART Tx | Touch | |
-| 1 | DIO | UART Tx | Touch | |
-| 1 | DIO | UART Tx | Touch | |
+| 0  | UART Rx |
+| 1  | UART Tx |
+| 3  | CAN Tx | 
+| 4  | CAN Rx | 
+| 5  | DIO | PWM |
+| 6  | DIO | PWM | 
+| 9  | DIO | PWM |
+| 10 | DIO | PWM | SPI CS |
+| 11 | DIO | PWM | SPI DO |
+| 12 | DIO | PWM | SPI DI |
 
 
 | Syntax      | Description |

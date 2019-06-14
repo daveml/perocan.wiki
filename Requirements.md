@@ -18,6 +18,7 @@ Analog Input
 Digital Input  
 Digital Output  
 I2C - Input 
+RS-232 - IO
  
 - Data Transported  
 Analog IN - 8-bit ADC (down converted from 10-bit)  

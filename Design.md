@@ -24,7 +24,7 @@ Example structure
 ```
 
 
-Teensy Pin Assignments
-|Pin # | Fcn #1 | Fcn #2 | Fcn #3 | Fcn #4|
-|------|-------|-------|-------|-------|
+Teensy Pin Assignments  
+| Pin # | Fcn #1 | Fcn #2 | Fcn #3 | Fcn #4|
+| --- | --- | --- | --- | --- |
 | | | | | |

@@ -16,4 +16,11 @@ PWM
 Analog Input  
 Digital Input  
 Digital Output  
-I2C  
+I2C
+
+- Data Transported  
+IN - 8-bit ADC  
+IN/OUT - Digital IO  
+I2C - ReadOnly Metadata  
+Status - Inline and global
+

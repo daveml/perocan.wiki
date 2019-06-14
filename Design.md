@@ -39,8 +39,8 @@ Teensy Pin Assignments
 | 11 | DIO | SPI DO |
 | 12 | DIO | SPI DI |
 | 13 | SPI SCK |
-| 16 | DIO |
-| 17 | DIO |
+| 16 | DIO | ANLG |
+| 17 | DIO | ANLG |
 | 18 | ANLG | I2C SDA |
 | 19 | ANLG | I2C SCL |
 | 20 | ANLG |

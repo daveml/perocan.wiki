@@ -3,7 +3,7 @@
 ## [Observations](https://github.com/daveml/perocan/wiki/Observations)
 
 
-table tr th, table tr td {
+.markdown-here-wrapper  {
   font-family: monospace
 1234567890  
 abcdefghij
